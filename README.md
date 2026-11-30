@@ -43,6 +43,8 @@ Wybrane certyfikaty Cisco Networking Academy (Linux, sieci, cybersecurity, Pytho
 
 | Projekt | Opis |
 | :--- | :--- |
+| 🧾 **[ksef-przegladarka](https://github.com/xBestia2004/ksef-przegladarka)** | Darmowa przeglądarka własnych faktur z KSeF (oficjalne API MF): logowanie tokenem lub certyfikatem, filtry, XML, PDF z kodem QR, CSV. Django + HTMX, 70 testów. |
+| 🏢 **[otwarte-firmy](https://github.com/xBestia2004/otwarte-firmy)** | Otwarta wyszukiwarka polskich firm na oficjalnych rejestrach (KRS, REGON, CEIDG, VAT, VIES, GLEIF) z publicznym API i raportami PDF. Django, Celery, PostgreSQL. |
 | 🛠️ **[sysadmin-toolkit](https://github.com/xBestia2004/sysadmin-toolkit)** | Produkcyjne skrypty administracyjne, diagnostyczne i bezpieczeństwa dla Linuksa (Bash i Python). |
 | 🖥️ **[konfigurator-win](https://github.com/xBestia2004/konfigurator-win)** | Skrypty PowerShell do pobrania, dostosowania i wyposażenia Windows 10/11 — CLI i kreator GUI. |
 | 🌐 **[xBestia2004.github.io](https://github.com/xBestia2004/xBestia2004.github.io)** | Osobista strona i portfolio IT: [dariuszkisiel.pl](https://dariuszkisiel.pl/). |
