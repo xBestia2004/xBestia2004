@@ -6,11 +6,34 @@
   <a href="https://dariuszkisiel.pl/"><img src="https://img.shields.io/badge/Portfolio-dariuszkisiel.pl-0d0d0f?style=flat-square&logo=googlechrome&logoColor=c8a96a" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/dariusz-kisiel/"><img src="https://img.shields.io/badge/LinkedIn-Dariusz_Kisiel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://profile.hackthebox.com/profile/01a1cc77-43d5-739f-9aeb-d654a6a9dc25"><img src="https://img.shields.io/badge/Hack_The_Box-xBestia2004-0d0d0f?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"></a>
-  <a href="https://wilczysprzet.pl/"><img src="https://img.shields.io/badge/Wilczy_Sprzęt-wilczysprzet.pl-16161a?style=flat-square&logo=firefoxbrowser&logoColor=c8a96a" alt="Wilczy Sprzęt"></a>
+  <a href="https://wilczysprzet.pl/"><img src="https://img.shields.io/badge/Wilczy_Sprz%C4%99t-wilczysprzet.pl-16161a?style=flat-square&logo=firefoxbrowser&logoColor=c8a96a" alt="Wilczy Sprzęt"></a>
   <a href="mailto:dariuszkisiel@wilczysprzet.pl"><img src="https://img.shields.io/badge/E--mail-Kontakt-16161a?style=flat-square&logo=minutemailer&logoColor=c8a96a" alt="E-mail"></a>
 </p>
 
 > 💼 **Szukam pracy w IT:** helpdesk, service desk, SOC L1 albo administracja Linux — zdalnie lub w Lublinie, od zaraz. Zapraszam do kontaktu przez [e-mail](mailto:dariuszkisiel@wilczysprzet.pl) lub [LinkedIn](https://www.linkedin.com/in/dariusz-kisiel/).
+
+
+<details>
+<summary><b>🇬🇧 English summary</b></summary>
+
+<br>
+
+Hi! I am **Dariusz Kisiel (BlackWolfHacker)** — an IT technician and Computer Science student at the John Paul II Catholic University of Lublin (KUL), Poland.
+
+- **Open to IT roles:** Helpdesk, Service Desk, SOC L1, or Junior Linux Administration (remote or Lublin, available immediately).
+- **Focus areas:** Linux (Debian/Ubuntu), Proxmox VE, Docker, LAN networking, backups, PowerShell/Bash/Python automation, and hardware diagnostics.
+- **Company:** I run [Wilczy Sprzęt](https://wilczysprzet.pl/) (hardware service, refurbished laptops, Linux/Proxmox deployments, LAN & backups).
+- **Certifications & labs:** **35 completed Cisco Networking Academy courses** (including CCNA track, Network Defense, Endpoint Security, Cyber Threat Management, Linux Essentials, Python Essentials 1–2) and active practice on [Hack The Box](https://profile.hackthebox.com/profile/01a1cc77-43d5-739f-9aeb-d654a6a9dc25).
+- **Selected projects:**
+  - `ksef-przegladarka` — local open-source viewer for Polish e-invoices (KSeF 2.0 API, XAdES/token auth, Django + HTMX, AGPL-3.0).
+  - `otwarte-firmy` — open-source Polish company search using official public registries (KRS, REGON, CEIDG, VAT, VIES, GLEIF, Django + Celery + PostgreSQL, AGPL-3.0).
+  - `UniMac` — cross-platform macOS USB & VM image builder (Python + PySide6, fork of MultiMac extended for Linux/Windows).
+  - `sysadmin-toolkit` — Linux admin, diagnostics & security scripts (Bash/Python, `--dry-run`, MIT).
+  - `konfigurator-win` — Windows 10/11 setup, debloat & USB creator (PowerShell/Bash, CLI + GUI, MIT).
+
+**Contact:** [dariuszkisiel.pl](https://dariuszkisiel.pl/) · [dariuszkisiel@wilczysprzet.pl](mailto:dariuszkisiel@wilczysprzet.pl) · [LinkedIn](https://www.linkedin.com/in/dariusz-kisiel/)
+
+</details>
 
 ---
 
