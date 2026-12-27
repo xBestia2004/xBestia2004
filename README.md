@@ -1,26 +1,30 @@
 # Cześć, jestem Dariusz Kisiel 👋
 
-**BlackWolfHacker** · technik informatyk · sysadmin / DevOps / bezpieczeństwo · Lublin
+**BlackWolfHacker** · technik informatyk · Linux / sieci / bezpieczeństwo / automatyzacja · Lublin
 
 <p>
-  <a href="https://dariuszkisiel.pl/"><img src="https://img.shields.io/badge/Portfolio-dariuszkisiel.pl-07110e?style=flat-square&logo=github&logoColor=00e58f" alt="Portfolio"></a>
-  <a href="https://wilczysprzet.pl/"><img src="https://img.shields.io/badge/Wilczy%20Sprzęt-wilczysprzet.pl-181717?style=flat-square&logo=firefoxbrowser&logoColor=white" alt="Wilczy Sprzęt"></a>
-  <a href="https://github.com/xBestia2004"><img src="https://img.shields.io/badge/GitHub-xBestia2004-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://dariuszkisiel.pl/"><img src="https://img.shields.io/badge/Portfolio-dariuszkisiel.pl-0d0d0f?style=flat-square&logo=googlechrome&logoColor=c8a96a" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/dariusz-kisiel/"><img src="https://img.shields.io/badge/LinkedIn-Dariusz_Kisiel-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://profile.hackthebox.com/profile/01a1cc77-43d5-739f-9aeb-d654a6a9dc25"><img src="https://img.shields.io/badge/Hack_The_Box-xBestia2004-0d0d0f?style=flat-square&logo=hackthebox&logoColor=9FEF00" alt="Hack The Box"></a>
+  <a href="https://wilczysprzet.pl/"><img src="https://img.shields.io/badge/Wilczy_Sprzęt-wilczysprzet.pl-16161a?style=flat-square&logo=firefoxbrowser&logoColor=c8a96a" alt="Wilczy Sprzęt"></a>
+  <a href="mailto:dariuszkisiel@wilczysprzet.pl"><img src="https://img.shields.io/badge/E--mail-Kontakt-16161a?style=flat-square&logo=minutemailer&logoColor=c8a96a" alt="E-mail"></a>
 </p>
+
+> 💼 **Szukam pracy w IT:** helpdesk, service desk, SOC L1 albo administracja Linux — zdalnie lub w Lublinie, od zaraz. Zapraszam do kontaktu przez [e-mail](mailto:dariuszkisiel@wilczysprzet.pl) lub [LinkedIn](https://www.linkedin.com/in/dariusz-kisiel/).
 
 ---
 
 ## O mnie
 
-Jestem technikiem informatykiem i studentem informatyki na Katolickim Uniwersytecie Lubelskim. Łączę praktyczną pracę ze sprzętem z administracją systemów **Linux** i **Windows**, wirtualizacją oraz automatyzacją powtarzalnych zadań.
+Jestem technikiem informatykiem i studentem informatyki na Katolickim Uniwersytecie Lubelskim. Łączę praktyczną pracę ze sprzętem z administracją systemami **Linux** i **Windows**, sieciami LAN, wirtualizacją oraz automatyzacją powtarzalnych zadań.
 
-Prowadzę **[Wilczy Sprzęt](https://wilczysprzet.pl/)** — serwis i laboratorium sprzętowe w Lublinie: diagnostyka i naprawa, laptopy poleasingowe, wdrożenia Linuksa i Proxmoxa, sieci oraz kopie zapasowe. Pracuję stacjonarnie i zdalnie.
+Prowadzę **[Wilczy Sprzęt](https://wilczysprzet.pl/)** — serwis i laboratorium sprzętowe w Lublinie: diagnostyka i modernizacja komputerów, laptopy poleasingowe, wdrożenia Linuksa i Proxmoxa, sieci oraz kontrola kopii zapasowych. Pracuję stacjonarnie i zdalnie.
 
-- 📍 **Lokalizacja:** Lublin, Polska
+- 📍 **Lokalizacja:** Lublin, Polska (praca lokalna i zdalna)
 - 🎓 **Edukacja:** technik informatyk · informatyka (KUL)
-- 🧪 **Zainteresowania:** Linux, Proxmox VE, DevOps, sieci, bezpieczeństwo systemów, homelab
-
-Wybrane certyfikaty Cisco Networking Academy (Linux, sieci, cybersecurity, Python) znajdziesz na [stronie portfolio](https://dariuszkisiel.pl/).
+- 🧪 **Obszary:** Linux, Proxmox VE, sieci LAN, backup, bezpieczeństwo systemów, automatyzacja
+- 🛡️ **Praktyka bezpieczeństwa:** aktywnie ćwiczę na [Hack The Box](https://profile.hackthebox.com/profile/01a1cc77-43d5-739f-9aeb-d654a6a9dc25)
+- 🏅 **Certyfikaty:** **35 ukończonych kursów Cisco Networking Academy** (ścieżka CCNA, Network Defense, Endpoint Security, Cyber Threat Management, Linux Essentials, Python Essentials 1–2 i inne) — pełna lista na [dariuszkisiel.pl](https://dariuszkisiel.pl/#wyksztalcenie) oraz [LinkedIn](https://www.linkedin.com/in/dariusz-kisiel/details/certifications/)
 
 ---
 
@@ -32,34 +36,33 @@ Wybrane certyfikaty Cisco Networking Academy (Linux, sieci, cybersecurity, Pytho
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-0C4B33?style=flat-square&logo=django&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Proxmox](https://img.shields.io/badge/Proxmox_VE-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## Projekty
+## Wybrane projekty
 
-| Projekt | Opis |
-| :--- | :--- |
-| 🧾 **[ksef-przegladarka](https://github.com/xBestia2004/ksef-przegladarka)** | Darmowa przeglądarka własnych faktur z KSeF (oficjalne API MF): logowanie tokenem lub certyfikatem, filtry, XML, PDF z kodem QR, CSV. Django + HTMX, 70 testów. |
-| 🏢 **[otwarte-firmy](https://github.com/xBestia2004/otwarte-firmy)** | Otwarta wyszukiwarka polskich firm na oficjalnych rejestrach (KRS, REGON, CEIDG, VAT, VIES, GLEIF) z publicznym API i raportami PDF. Django, Celery, PostgreSQL. |
-| 🛠️ **[sysadmin-toolkit](https://github.com/xBestia2004/sysadmin-toolkit)** | Produkcyjne skrypty administracyjne, diagnostyczne i bezpieczeństwa dla Linuksa (Bash i Python). |
-| 🖥️ **[konfigurator-win](https://github.com/xBestia2004/konfigurator-win)** | Skrypty PowerShell do pobrania, dostosowania i wyposażenia Windows 10/11 — CLI i kreator GUI. |
-| 🌐 **[xBestia2004.github.io](https://github.com/xBestia2004/xBestia2004.github.io)** | Osobista strona i portfolio IT: [dariuszkisiel.pl](https://dariuszkisiel.pl/). |
+| Projekt | Stack | Opis |
+| :--- | :--- | :--- |
+| 🧾 **[ksef-przegladarka](https://github.com/xBestia2004/ksef-przegladarka)** | Python · Django · HTMX | Darmowa, lokalna przeglądarka własnych faktur z KSeF 2.0 (oficjalne API MF): logowanie certyfikatem (XAdES) lub tokenem, filtry, XML, PDF z kodem QR, CSV. AGPL-3.0. |
+| 🏢 **[otwarte-firmy](https://github.com/xBestia2004/otwarte-firmy)** | Python · Django · Celery · PostgreSQL | Otwarta wyszukiwarka polskich firm oparta wyłącznie na oficjalnych rejestrach (KRS, REGON, CEIDG, VAT, VIES, GLEIF) z REST API i raportami PDF. AGPL-3.0. |
+| 🍎 **[UniMac](https://github.com/xBestia2004/UniMac)** | Python · PySide6 · Qt | Wieloplatformowy kreator bootowalnego USB z wieloma wersjami macOS oraz obrazów VM (QCOW2, VMDK, VHDX, VDI). Fork [MultiMac](https://github.com/KantBStoppd/MultiMac) rozszerzony o Linux/Windows i GUI Qt. |
+| 🛠️ **[sysadmin-toolkit](https://github.com/xBestia2004/sysadmin-toolkit)** | Bash · Python · Linux | Produkcyjne skrypty administracyjne, diagnostyczne i bezpieczeństwa dla Linuksa z trybem `--dry-run` i menu `./zarzadzaj.sh`. MIT. |
+| 🖥️ **[konfigurator-win](https://github.com/xBestia2004/konfigurator-win)** | PowerShell · Bash · Windows | Skrypty do pobrania, debloatu i wyposażenia Windows 10/11 — CLI, kreator GUI oraz kreator nośnika USB z Linuksa/macOS. MIT. |
+| 🌐 **[xBestia2004.github.io](https://github.com/xBestia2004/xBestia2004.github.io)** | HTML · CSS | Kod źródłowy strony portfolio [dariuszkisiel.pl](https://dariuszkisiel.pl/). |
 
 ---
 
 ## Statystyki GitHub
 
 <p>
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=xBestia2004&show_icons=true&theme=github_dark&hide_border=true&title_color=00e58f&icon_color=00e58f&include_all_commits=true" alt="Statystyki GitHub użytkownika xBestia2004" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xBestia2004&layout=compact&theme=github_dark&hide_border=true&title_color=00e58f&langs_count=6" alt="Najczęściej używane języki" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=xBestia2004&theme=github-dark-blue&hide_border=true&ring=00e58f&fire=00e58f&currStreakLabel=00e58f" alt="Seria aktywności GitHub" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=xBestia2004&show_icons=true&theme=github_dark&bg_color=0d0d0f&hide_border=true&title_color=c8a96a&icon_color=c8a96a&text_color=f3eee6&include_all_commits=true" alt="Statystyki GitHub użytkownika xBestia2004" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=xBestia2004&layout=compact&theme=github_dark&bg_color=0d0d0f&hide_border=true&title_color=c8a96a&text_color=f3eee6&langs_count=6" alt="Najczęściej używane języki" />
 </p>
 
 ## Aktywność
@@ -74,9 +77,11 @@ Wybrane certyfikaty Cisco Networking Academy (Linux, sieci, cybersecurity, Pytho
 
 ## Kontakt
 
-Szukasz wsparcia przy serwisie sprzętu, Linuksie, sieci albo automatyzacji? Napisz.
+Masz ofertę pracy albo potrzebujesz wsparcia przy Linuksie, sieci, backupach lub sprzęcie? Napisz lub zadzwoń.
 
-- 🌐 Portfolio: [dariuszkisiel.pl](https://dariuszkisiel.pl/) · [xbestia2004.github.io](https://xbestia2004.github.io/)
+- 🌐 Portfolio: [dariuszkisiel.pl](https://dariuszkisiel.pl/)
 - 🐺 Wilczy Sprzęt: [wilczysprzet.pl](https://wilczysprzet.pl/)
 - ✉️ E-mail: [dariuszkisiel@wilczysprzet.pl](mailto:dariuszkisiel@wilczysprzet.pl)
+- 📞 Telefon: [+48 573 819 180](tel:+48573819180)
 - 💼 LinkedIn: [Dariusz Kisiel](https://www.linkedin.com/in/dariusz-kisiel/)
+- 🛡️ Hack The Box: [xBestia2004](https://profile.hackthebox.com/profile/01a1cc77-43d5-739f-9aeb-d654a6a9dc25)
